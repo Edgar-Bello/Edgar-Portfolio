@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Edgar Bello – CS student at UTRGV passionate about robotics, autonomous systems, and software engineering.">
+  <title>Edgar Bello</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">Edgar Bello</a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-icons">
+        <!-- GitHub -->
+        <a href="https://github.com/Edgar-Bello" target="_blank" rel="noopener" aria-label="GitHub" class="icon-link">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/belloedgar" target="_blank" rel="noopener" aria-label="LinkedIn" class="icon-link">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@edgarbellogonzalez6757/videos" target="_blank" rel="noopener" aria-label="YouTube" class="icon-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+        <!-- Instagram (Cowbots) -->
+        <a href="https://www.instagram.com/cowbots.robotics/" target="_blank" rel="noopener" aria-label="Cowbots Instagram" class="icon-link">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-layout">
+      <div class="hero-text">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">Edgar Bello</h1>
+        <p class="hero-title">Computer Science Student &amp; Robotics Engineer</p>
+        <p class="hero-desc">
+          CS student at UTRGV passionate about autonomous systems, robotics, and
+          building things that work in the real world. Currently researching drone
+          autonomy at the MARS Lab and leading Cowbots Robotics.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+        <div class="hero-tags">
+          <span>🎓 UTRGV &bull; Computer Science</span>
+          <span>📍 Edinburg, TX</span>
+          <span>🔬 MARS Lab Researcher</span>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img src="images/profile.jpg" alt="Edgar Bello">
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint"><div class="scroll-line"></div></div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-bio">
+          <p>
+            I'm a <strong>Computer Science student</strong> at the University of Texas Rio Grande Valley
+            (expected May 2028), pursuing a minor in Electrical Engineering. I maintain a 3.80 GPA and
+            am passionate about the intersection of software, robotics, and intelligent systems.
+          </p>
+          <p>
+            From building VEX robots with 99% path accuracy to developing AI-powered ASL recognition
+            systems, I love tackling complex engineering challenges. I'm currently working with
+            <strong>Dr. Qi Lu at the MARS Lab</strong>, conducting research on drone autonomy and perception.
+          </p>
+          <p>
+            I co-founded <strong>Cowbots Robotics</strong> at UTRGV, where our team mentors 100+
+            high school students in competitive robotics and promotes STEM outreach across the
+            Rio Grande Valley.
+          </p>
+          <div class="edu-block">
+            <div class="edu-logo">UTRGV</div>
+            <div class="edu-info">
+              <strong>University of Texas Rio Grande Valley</strong>
+              <span>B.S. Computer Science &bull; Minor in Electrical Engineering</span>
+              <span>GPA 3.80 &bull; Expected May 2028</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h4>Programming Languages</h4>
+            <div class="tag-list">
+              <span class="tag">C++</span>
+              <span class="tag">Java</span>
+              <span class="tag">Python</span>
+              <span class="tag">Assembly</span>
+              <span class="tag">HTML / CSS</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Robotics &amp; Embedded Systems</h4>
+            <div class="tag-list">
+              <span class="tag">ROS2</span>
+              <span class="tag">ArduPilot</span>
+              <span class="tag">Arduino</span>
+              <span class="tag">Raspberry Pi</span>
+              <span class="tag">PID Control</span>
+              <span class="tag">Odometry</span>
+              <span class="tag">Sensor Integration</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Tools &amp; Software</h4>
+            <div class="tag-list">
+              <span class="tag">Git</span>
+              <span class="tag">ORB-SLAM3</span>
+              <span class="tag">COLMAP</span>
+              <span class="tag">Gazebo</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">SolidEdge</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Languages</h4>
+            <div class="tag-list">
+              <span class="tag">English</span>
+              <span class="tag">Spanish (Native)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2>Projects</h2>
+        <div class="section-line"></div>
+        <p class="section-sub">Robots, drones, software, and more.</p>
+      </div>
+
+      <!-- 1 ── DRONE VOLUME MAPPER (main featured) -->
+      <article class="project-card project-featured">
+        <div class="featured-body">
+          <div class="featured-left">
+            <div class="featured-top">
+              <span class="card-icon" style="font-size:2.2rem">🚁</span>
+              <span class="featured-badge">Featured Project &bull; MARS Lab</span>
+            </div>
+            <h3>Drone Volume Mapper</h3>
+            <p>
+              Indoor 3D volume estimation system using an autonomous drone equipped with a depth
+              camera and ORB-SLAM3. The drone navigates enclosed spaces autonomously, builds
+              real-time 3D point clouds via SLAM, then computes room volume through plane
+              detection and convex-hull algorithms.
+            </p>
+            <p>
+              Built on ROS2 Jazzy with ArduPilot flight control and support for Intel RealSense D455
+              and OAK-D Lite cameras. Includes a Gazebo simulation environment, camera calibration
+              utilities, and automated post-flight photogrammetry pipelines via COLMAP.
+            </p>
+            <div class="card-tags" style="margin-top:10px">
+              <span class="tag tag-python">Python</span>
+              <span class="tag tag-robot">ROS2</span>
+              <span class="tag tag-algo">ORB-SLAM3</span>
+              <span class="tag tag-hw">ArduPilot</span>
+              <span class="tag tag-algo">COLMAP</span>
+              <span class="tag tag-hw">Intel RealSense</span>
+            </div>
+          </div>
+          <div class="featured-right">
+            <div class="featured-stats">
+              <div class="stat"><span class="stat-num">3D</span><span class="stat-label">Point Cloud</span></div>
+              <div class="stat"><span class="stat-num">ROS2</span><span class="stat-label">Middleware</span></div>
+              <div class="stat"><span class="stat-num">SLAM</span><span class="stat-label">Realtime Map</span></div>
+              <div class="stat"><span class="stat-num">UAV</span><span class="stat-label">Auto Flight</span></div>
+            </div>
+            <a href="https://github.com/Edgar-Bello/drone-volume-mapper" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;justify-content:center">
+              View on GitHub
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 ── ASL RECOGNITION ASSISTANT (secondary featured + video) -->
+      <article class="project-card project-secondary">
+        <div class="secondary-body">
+          <div class="secondary-left">
+            <div class="card-top">
+              <span class="card-icon">🤟</span>
+              <div class="card-links">
+                <a href="https://github.com/Edgar-Bello" target="_blank" rel="noopener" title="GitHub">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>ASL Recognition Assistant</h3>
+            <div class="secondary-badge-row">
+              <span class="secondary-badge">Hackathon Project</span>
+              <span class="secondary-badge">Nov 2025</span>
+            </div>
+            <p>
+              AI-powered ASL interpreter built at a 4-person hackathon. Trained a custom model on
+              MediaPipe hand-landmark data to recognize all <strong>26 ASL letters</strong> and
+              <strong>15 high-frequency words</strong> with <strong>over 90% accuracy</strong>.
+            </p>
+            <p>
+              Full recognition pipeline built in Python — model training, real-time inference, and
+              a text-accumulation system that converts finalized phrases to speech. JavaScript +
+              HTML frontend delivers live visual feedback.
+            </p>
+            <div class="card-tags">
+              <span class="tag tag-python">Python</span>
+              <span class="tag tag-js">JavaScript</span>
+              <span class="tag tag-ai">AI / ML</span>
+              <span class="tag tag-web">HTML</span>
+            </div>
+          </div>
+          <div class="secondary-right">
+            <p class="video-label">Hackathon Submission Video</p>
+            <a href="https://youtu.be/t_RUXqpyPOk?si=wAPxv5bcjgv5MvKe" target="_blank" rel="noopener" class="video-thumb">
+              <img src="https://img.youtube.com/vi/t_RUXqpyPOk/hqdefault.jpg" alt="ASL Recognition Assistant – Hackathon Submission">
+              <div class="video-play">
+                <svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+              </div>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 ── REGULAR PROJECT GRID -->
+      <div class="projects-grid">
+
+        <!-- VEX Autonomous Robot -->
+        <article class="project-card">
+          <div class="card-img-wrap">
+            <img src="images/vex-robot.jpg" alt="VEX Autonomous Robot">
+          </div>
+          <div class="card-top">
+            <span class="card-icon">🤖</span>
+            <div class="card-links">
+              <a href="https://github.com/Edgar-Bello/Vex_Cowbots" target="_blank" rel="noopener" title="GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>VEX Autonomous Robot</h3>
+          <p>Custom path-following algorithms in C++ achieving <strong>99% path accuracy</strong> with positional tolerance under 0.5 in. Implemented odometry, motion profiling, and PID control.</p>
+          <div class="card-tags">
+            <span class="tag tag-cpp">C++</span>
+            <span class="tag tag-robot">Robotics</span>
+            <span class="tag tag-algo">PID Control</span>
+          </div>
+        </article>
+
+        <!-- FRC Robot -->
+        <article class="project-card">
+          <div class="card-img-wrap">
+            <img src="images/frc-robot.jpg" alt="FRC Crescendo Robot with Edgar">
+          </div>
+          <div class="card-top">
+            <span class="card-icon">⚙️</span>
+            <div class="card-links">
+              <a href="https://www.youtube.com/@edgarbellogonzalez6757/videos" target="_blank" rel="noopener" title="FRC Tutorial Series on YouTube">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+              <a href="https://github.com/Edgar-Bello/Robot_Code_Crescendo" target="_blank" rel="noopener" title="GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>FRC Robot — Crescendo</h3>
+          <p>Teleoperated + autonomous robot code for the Golden Hawks FRC 2024 season. Also published a full tutorial series on YouTube teaching FRC programming from scratch.</p>
+          <div class="card-tags">
+            <span class="tag tag-java">Java</span>
+            <span class="tag tag-robot">FRC</span>
+            <span class="tag tag-robot">Robotics</span>
+          </div>
+        </article>
+
+        <!-- IEEE Testbot -->
+        <article class="project-card">
+          <div class="card-img-wrap">
+            <img src="images/ieee-robot.jpg" alt="IEEE Robot at Region 5 Congress">
+          </div>
+          <div class="card-top">
+            <span class="card-icon">🔬</span>
+            <div class="card-links">
+              <a href="https://github.com/Edgar-Bello/IEEE_Testbot" target="_blank" rel="noopener" title="GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>IEEE Robotics Bot</h3>
+          <p>Autonomous robot using odometry-based navigation on a Raspberry Pi, built for the UTRGV IEEE chapter and competed at the <strong>2026 IEEE Region 5 Congress</strong> in Colorado.</p>
+          <div class="card-tags">
+            <span class="tag tag-python">Python</span>
+            <span class="tag tag-hw">Raspberry Pi</span>
+            <span class="tag tag-robot">Odometry</span>
+          </div>
+        </article>
+
+        <!-- Expense Tracker -->
+        <article class="project-card">
+          <div class="card-top">
+            <span class="card-icon">💰</span>
+            <div class="card-links">
+              <a href="https://github.com/Edgar-Bello/Expense_Tracker" target="_blank" rel="noopener" title="GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Expense Tracker</h3>
+          <p>Desktop application for personal financial management with a Java Swing GUI and SQLite backend. Supports expense categorization, transaction history, and budget tracking.</p>
+          <div class="card-tags">
+            <span class="tag tag-java">Java</span>
+            <span class="tag tag-db">SQLite</span>
+            <span class="tag tag-sw">Swing GUI</span>
+          </div>
+        </article>
+
+        <!-- RA Portfolio -->
+        <article class="project-card">
+          <div class="card-top">
+            <span class="card-icon">🌐</span>
+            <div class="card-links">
+              <a href="https://ra-portfolio-teal.vercel.app" target="_blank" rel="noopener" title="Live site">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/Edgar-Bello/RA_Portfolio" target="_blank" rel="noopener" title="GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>RA Portfolio Website</h3>
+          <p>Personal portfolio website built in TypeScript for the Resident Assistant application at UTRGV, showcasing leadership experience and community involvement.</p>
+          <div class="card-tags">
+            <span class="tag tag-ts">TypeScript</span>
+            <span class="tag tag-web">Web Dev</span>
+          </div>
+        </article>
+
+      </div><!-- /projects-grid -->
+    </div>
+  </section>
+
+  <!-- ===== RESEARCH ===== -->
+  <section class="section" id="research">
+    <div class="container">
+      <div class="section-header">
+        <h2>Research</h2>
+        <div class="section-line"></div>
+        <p class="section-sub">Academic research and autonomous systems.</p>
+      </div>
+      <div class="research-card">
+        <div class="research-icon-wrap">
+          <span>🚁</span>
+        </div>
+        <div class="research-body">
+          <div class="research-meta">
+            <h3>MARS Lab — University of Texas Rio Grande Valley</h3>
+            <span class="badge"> May 2026 – Present</span>
+          </div>
+          <p class="research-role">Undergraduate Researcher &bull; Advisor: Dr. Qi Lu</p>
+          <p>
+            Working at the <strong>Multiple Autonomous Robotic Systems (MARS) Lab</strong>
+            under Dr. Qi Lu. Current research focuses on <strong>drone autonomy and perception</strong>,
+            developing systems for robust UAV operation — including autonomous volume mapping,
+            flight control algorithms, sensor fusion, and real-time 3D reconstruction in complex
+            indoor environments.
+          </p>
+          <div class="tag-list">
+            <span class="tag tag-ai">Drone / UAV</span>
+            <span class="tag tag-robot">Autonomous Systems</span>
+            <span class="tag tag-algo">3D Perception</span>
+            <span class="tag tag-hw">SLAM</span>
+            <span class="tag tag-robot">ROS2</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <h2>Experience</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-marker"></div>
+          <div class="tl-content">
+            <div class="tl-head">
+              <div>
+                <h3>Founder &amp; Vice-President</h3>
+                <span class="tl-org">Cowbots Robotics &bull; UTRGV</span>
+              </div>
+              <span class="tl-date">Jul 2025 – May 2026</span>
+            </div>
+            <ul>
+              <li>Co-founded Cowbots Robotics at UTRGV, mentoring <strong>100+ high school students</strong> in competitive robotics and promoting STEM outreach across the Rio Grande Valley.</li>
+              <li>Led the team's competitive debut in Corpus Christi, TX — securing <strong>3rd place and a $500 award</strong> against other universities after just 3 months of preparation with 2 robots.</li>
+              <li>Established partnerships with local schools and recruited <strong>50+ members</strong> to grow the organization's reach and impact.</li>
+            </ul>
+            <a href="https://www.instagram.com/cowbots.robotics/" target="_blank" rel="noopener" class="tl-social">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+              @cowbots.robotics
+            </a>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-marker"></div>
+          <div class="tl-content">
+            <div class="tl-head">
+              <div>
+                <h3>Tutor</h3>
+                <span class="tl-org">Learning Center &bull; UTRGV</span>
+              </div>
+              <span class="tl-date">Aug 2025 – May 2026</span>
+            </div>
+            <ul>
+              <li>Provided individualized tutoring in mathematics (Algebra through Calculus II) and Computer Science, improving students' conceptual understanding by approximately <strong>40%</strong>.</li>
+              <li>Managed <strong>12+ weekly appointments</strong>, adapting complex concepts to various learning styles to ensure mastery and confidence.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-marker"></div>
+          <div class="tl-content">
+            <div class="tl-head">
+              <div>
+                <h3>Resident Assistant</h3>
+                <span class="tl-org">Housing &amp; Residence Life &bull; UTRGV</span>
+              </div>
+              <span class="tl-date">Aug 2025 – Present</span>
+            </div>
+            <ul>
+              <li>Managed conflict resolution and crisis intervention for a diverse floor of <strong>30+ residents</strong>.</li>
+              <li>Maintained a safe and inclusive living environment through proactive mediation and community programming.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container contact-wrap">
+      <div class="section-header">
+        <h2>Get In Touch</h2>
+        <div class="section-line"></div>
+      </div>
+      <p class="contact-intro">
+        I'm always open to new opportunities, collaborations, or just a conversation
+        about robotics and CS. Feel free to reach out!
+      </p>
+      <div class="contact-btns">
+        <a href="mailto:edgarbelloglz@gmail.com" class="btn btn-primary">Email Me</a>
+        <a href="https://www.linkedin.com/in/belloedgar" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+        <a href="https://github.com/Edgar-Bello" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Edgar Bello</span>
+      <div class="footer-links">
+        <a href="mailto:edgarbelloglz@gmail.com">Email</a>
+        <a href="https://github.com/Edgar-Bello" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/belloedgar" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.youtube.com/@edgarbellogonzalez6757/videos" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/cowbots.robotics/" target="_blank" rel="noopener">Cowbots IG</a>
+      </div>
+      <span class="footer-copy">&copy; 2026 Edgar Bello</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
